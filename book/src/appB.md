@@ -44,7 +44,7 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Confusion Matrix.** A table counting predictions by actual and predicted class. It shows true positives, false positives, false negatives, and true negatives, from which many metrics are derived.
 
-**Counterfactual Explanation.** A description of the smallest change to an input that would have produced a different output, such as the income that would have led to approval.
+**Counterfactual Explanation.** A description of the smallest change to an input that would have produced a different output, such as the lower claims count that would have brought an insurance quote under a given premium.
 
 **Cross-Validation.** Splitting data into several folds, training on all but one fold and testing on the held-out fold in turn, to estimate performance more stably.
 
@@ -60,7 +60,7 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Datasheet.** A structured document describing a dataset's collection, contents, known gaps, and recommended uses. It is the dataset counterpart of the model card.
 
-**Decision Threshold.** The cutoff applied to a model's score to convert it into a decision, such as flagging a transaction. Changing it trades false positives against false negatives.
+**Decision Threshold.** The cutoff applied to a model's score to convert it into a decision, such as holding a parcel for inspection. Changing it trades false positives against false negatives.
 
 **Deployment.** Making a model or system available to produce predictions for real users or processes, including the configuration and operations that keep it running.
 
@@ -156,7 +156,7 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Label.** The target value attached to an example in supervised learning, produced by people, measurement, or later outcomes. Label quality often limits model quality.
 
-**Lagging Indicator.** A measure of outcomes that becomes visible only after the fact, such as realized losses or completed appeals.
+**Lagging Indicator.** A measure of outcomes that becomes visible only after the fact, such as confirmed errors or completed appeals.
 
 **Large Language Model.** A neural network trained on very large text corpora to predict and generate language. Its behavior depends heavily on prompts and on the data used in its training.
 
