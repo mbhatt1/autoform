@@ -12,7 +12,13 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Adversarial Example.** An input deliberately modified so that a model produces a wrong output, often with changes too small for a person to notice.
 
+**Agent.** A system in which a model, running in a loop, chooses which tools to call and when to stop, as opposed to a workflow whose steps are fixed in code.
+
+**Agent Harness.** The software around a model that turns it into a working agent: the loop, tools, instructions, context assembly, permission policy, sandbox, checks, state, and telemetry.
+
 **Algorithmic Bias.** Systematic and unfair differences in a system's outcomes across groups, arising from data, design choices, or deployment context. The phrase is also used loosely for statistical bias, so context matters.
+
+**Approximate Nearest Neighbor Search.** Index structures, such as graph-based or clustered indexes, that find vectors close to a query vector much faster than exact search at the cost of occasionally missing a true neighbor.
 
 **Area Under the ROC Curve (AUC).** A summary of how well a scoring model ranks positive cases above negative cases across all thresholds. A value of 0.5 corresponds to random ranking and 1.0 to perfect ranking.
 
@@ -22,9 +28,9 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Backtesting.** Evaluating a model or strategy on historical data as though it were running live, respecting the order in which information would have arrived.
 
-**Baseline.** A simple reference method, such as a rule, a majority-class predictor, or the current process, against which a model's gains must be measured.
-
 **Base Rate.** The proportion of cases in a population that belong to the positive class. When it is low, even an accurate detector produces mostly false alarms, and accuracy alone says little.
+
+**Baseline.** A simple reference method, such as a rule, a majority-class predictor, or the current process, against which a model's gains must be measured.
 
 **Batch Inference.** Generating predictions for many inputs at once on a schedule, rather than one request at a time in response to users.
 
@@ -38,11 +44,21 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **CI/CD.** Continuous integration and continuous delivery, the practice of automatically building, testing, and releasing software changes in small, frequent steps.
 
+**Circuit Breaker.** A wrapper around a remote call that stops sending requests after repeated failures and fails fast until a trial request succeeds, protecting both caller and callee.
+
+**Compaction.** Replacing older parts of an agent's conversation history with a summary so that work can continue within the context window.
+
 **Concept Drift.** A change over time in the relationship between inputs and the target the model predicts, so that a model that once fit the world no longer does.
 
 **Confidence Interval.** A range of values that, under stated assumptions, is expected to contain a parameter of interest with a specified frequency across repeated sampling. It is often reported around a metric.
 
 **Confusion Matrix.** A table counting predictions by actual and predicted class. It shows true positives, false positives, false negatives, and true negatives, from which many metrics are derived.
+
+**Context Engineering.** Deciding what information a model sees on each call, in what order and form, within its token budget.
+
+**Context Window.** The maximum amount of text, measured in tokens, that a model can take as input on one call, including instructions, history, retrieved material, and tool output.
+
+**Continuous Batching.** Scheduling for generative models in which requests join and leave the running batch between decoding steps instead of waiting for a whole batch to finish.
 
 **Counterfactual Explanation.** A description of the smallest change to an input that would have produced a different output, such as the lower claims count that would have brought an insurance quote under a given premium.
 
@@ -70,6 +86,8 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Distribution Shift.** A general term for any difference between the data a model was trained on and the data it encounters later. Data drift and concept drift are specific forms.
 
+**Dynamic Batching.** Grouping requests that arrive close together into one model call, bounded by a maximum batch size and a maximum queue delay.
+
 ## E
 
 **Embedding.** A dense numerical vector that represents an item, such as a word, image, or record, so that similar items lie close together in the vector space.
@@ -77,6 +95,8 @@ This glossary collects the terms used across the book. Where a term has more tha
 **Ensemble.** A model built by combining several models, such as by averaging their predictions or by voting, often to improve accuracy or stability.
 
 **Error Budget.** The amount of unreliability a service can tolerate over a period while still meeting its service-level objective. Spending it quickly is a signal to slow changes.
+
+**Evaluation Harness.** Software that runs a system under test over a dataset of cases and scores the results, commonly structured as dataset, solver, and scorer.
 
 **Evaluation Set.** Any data kept out of training and used to measure a model. Validation sets and test sets are both evaluation sets, and the general term is used where the distinction does not matter.
 
@@ -122,11 +142,17 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Guardrail.** A check or constraint placed around a model's inputs or outputs to block categories of unsafe or out-of-scope behavior.
 
+**Guide.** In harness engineering, a feedforward control that steers an agent before it acts, such as an instruction file, an example, or an architectural rule.
+
 ## H
 
 **Hallucination.** A fluent output from a generative model that is false or unsupported by its inputs or sources. The term describes the output, not the mechanism that produced it.
 
+**Harness Engineering.** The practice of designing, testing, and operating the software that surrounds a model, with attention to what the system should prevent, measure, and correct.
+
 **Hazard Analysis.** A structured examination of how a system could cause harm, the conditions that lead to harm, and the controls that prevent or limit it.
+
+**Hedged Request.** A duplicate request sent to a second replica after a short delay, using whichever response returns first, to cut tail latency.
 
 **Held-Out Data.** Data withheld from training so that performance is measured on examples the model has not seen. Validation and test sets are both held out.
 
@@ -149,6 +175,8 @@ This glossary collects the terms used across the book. Where a term has more tha
 **Interpretability.** The degree to which a human can understand the mechanism by which a model produces its output. It is often used interchangeably with explainability, though the two are not identical.
 
 ## K
+
+**Key-Value Cache (KV Cache).** In transformer inference, the stored attention keys and values for tokens already processed, reused at each decoding step so earlier tokens are not recomputed.
 
 **Kill Switch.** A mechanism that immediately disables a model or feature and returns the process to a safe state, operated by someone with clear authority to use it.
 
@@ -202,6 +230,10 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Parameter.** A value learned from data during training, such as a weight in a neural network or a coefficient in a linear model.
 
+**Point-in-Time Join.** A join that attaches to each training example only the feature values that were known at that example's timestamp, preventing leakage from the future.
+
+**Population Stability Index (PSI).** A drift statistic that sums, over bins, the difference between actual and expected proportions multiplied by the logarithm of their ratio.
+
 **Precision.** The proportion of positive predictions that are correct. It matters most when false positives are costly.
 
 **Prediction.** An output of a model for a given input, such as a score, a class label, or a generated value.
@@ -218,15 +250,21 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Quality Attribute.** A property of a system, such as latency, accuracy, fairness, or maintainability, that the system must meet to be acceptable.
 
+**Quantization.** Storing model weights, and sometimes activations, at lower numeric precision, for example 8-bit integers instead of 32-bit floats, to reduce memory and latency.
+
 ## R
 
 **Recall.** The proportion of actual positive cases that the model identifies. It matters most when missing a positive case is costly.
+
+**Reciprocal Rank Fusion.** A method for merging several ranked lists in which each item scores the sum of 1 / (k + rank) across the lists.
 
 **Red Teaming.** Deliberate, adversarial testing by a dedicated group that tries to make a system fail or behave unsafely, in order to find weaknesses before users do.
 
 **Reliability.** The probability that a system performs its intended function without failure over a stated period and under stated conditions.
 
 **Reproducibility.** The ability to obtain the same results again from the same code, data, and configuration, which requires recorded versions of each.
+
+**Reranker.** A slower, more accurate model that reorders a short list of candidates produced by a fast retrieval stage.
 
 **Responsible Engineering.** The practice of treating safety, fairness, transparency, accountability, and privacy as requirements to be designed for throughout a project, rather than checked at the end.
 
@@ -246,7 +284,11 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Safety.** Freedom from unacceptable harm. In machine-learning systems, it concerns harmful outputs and actions as well as the consequences of errors.
 
+**Sandbox.** An isolated execution environment that limits what code or an agent can read, write, and reach on the network.
+
 **Schema.** A formal description of the expected structure, types, and constraints of a dataset or message, used to validate data.
+
+**Sensor.** In harness engineering, a feedback control that checks an agent's work after it acts, such as a test suite, a type checker, or a reviewing model.
 
 **Service-Level Indicator.** A measured quantity that describes some aspect of a service's behavior, such as the fraction of requests answered within a time limit.
 
@@ -270,9 +312,15 @@ This glossary collects the terms used across the book. Where a term has more tha
 
 **Threat Model.** A structured description of who might attack a system, what they want, how they could do it, and what defenses apply.
 
-**Training-Serving Skew.** A mismatch between the way inputs are prepared for training and the way they are prepared at serving time, often caused by separate code paths. The model then receives data unlike what it learned from.
+**Time to First Token.** The delay between sending a request to a generative model and receiving the first piece of output.
+
+**Tool Call.** A structured request from a model to run a named function with arguments, executed by the harness, which returns the result to the model.
+
+**Trace.** A record of one request or agent run as a tree of timed steps, used for debugging, cost accounting, and evaluation.
 
 **Training Set.** The data used to fit a model's parameters.
+
+**Training-Serving Skew.** A mismatch between the way inputs are prepared for training and the way they are prepared at serving time, often caused by separate code paths. The model then receives data unlike what it learned from.
 
 **Transparency.** Openness about a system's existence, purpose, data, and behavior, sufficient for affected people and oversight bodies to understand and challenge it.
 

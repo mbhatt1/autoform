@@ -163,148 +163,162 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 14.9 Summary
 - 14.10 Further Readings
 
+**Chapter 15: Harness Engineering**
+- 15.1 Scenario: A Coding Agent for a Payments Monorepo
+- 15.2 What a Harness Is
+- 15.3 The Agent Loop and Tool Design
+- 15.4 Context Engineering and Memory
+- 15.5 Guides and Sensors
+- 15.6 Sandboxing, Permissions, and Untrusted Input
+- 15.7 Long-Running and Multi-Agent Harnesses
+- 15.8 Evaluation Harnesses
+- 15.9 Operating and Evolving a Harness
+- 15.10 Summary
+- 15.11 Further Readings
+
 ### Part IV: Proving It Works
 
-**Chapter 15: Quality Assurance Foundations**
-- 15.1 Testing
-- 15.2 Code Review
-- 15.3 Static Analysis
-- 15.4 Other Quality-Assurance Approaches
-- 15.5 Planning and Process Integration
-- 15.6 Summary
-- 15.7 Further Readings
+**Chapter 16: Quality Assurance Foundations**
+- 16.1 Testing
+- 16.2 Code Review
+- 16.3 Static Analysis
+- 16.4 Other Quality-Assurance Approaches
+- 16.5 Planning and Process Integration
+- 16.6 Summary
+- 16.7 Further Readings
 
-**Chapter 16: Model Quality**
-- 16.1 Scenario: Screening Retinal Images for Eye Disease
-- 16.2 Defining Correctness and Fit
-- 16.3 Measuring Prediction Accuracy
-- 16.4 Model Evaluation Beyond Accuracy
-- 16.5 Test-Data Adequacy
-- 16.6 Model Inspection
-- 16.7 Summary
-- 16.8 Further Readings
+**Chapter 17: Model Quality**
+- 17.1 Scenario: Screening Retinal Images for Eye Disease
+- 17.2 Defining Correctness and Fit
+- 17.3 Measuring Prediction Accuracy
+- 17.4 Model Evaluation Beyond Accuracy
+- 17.5 Test-Data Adequacy
+- 17.6 Model Inspection
+- 17.7 Summary
+- 17.8 Further Readings
 
-**Chapter 17: Data Quality**
-- 17.1 Scenario: Rebalancing a Bike-Share Network
-- 17.2 Data-Quality Challenges
-- 17.3 Data-Quality Checks
-- 17.4 Drift and Data-Quality Monitoring
-- 17.5 Data Quality Is a System-Wide Concern
-- 17.6 Summary
-- 17.7 Further Readings
+**Chapter 18: Data Quality**
+- 18.1 Scenario: Rebalancing a Bike-Share Network
+- 18.2 Data-Quality Challenges
+- 18.3 Data-Quality Checks
+- 18.4 Drift and Data-Quality Monitoring
+- 18.5 Data Quality Is a System-Wide Concern
+- 18.6 Summary
+- 18.7 Further Readings
 
-**Chapter 18: Pipeline and System Quality**
-- 18.1 Silent Mistakes in ML Pipelines
-- 18.2 Code Review for Pipelines
-- 18.3 Testing Pipeline Components
-- 18.4 Static Analysis of Pipelines
-- 18.5 Limits of Modular Reasoning
-- 18.6 System Testing and Component Interactions
-- 18.7 Testing Operations: Deployment and Monitoring
-- 18.8 Summary
-- 18.9 Further Readings
+**Chapter 19: Pipeline and System Quality**
+- 19.1 Silent Mistakes in ML Pipelines
+- 19.2 Code Review for Pipelines
+- 19.3 Testing Pipeline Components
+- 19.4 Static Analysis of Pipelines
+- 19.5 Limits of Modular Reasoning
+- 19.6 System Testing and Component Interactions
+- 19.7 Testing Operations: Deployment and Monitoring
+- 19.8 Summary
+- 19.9 Further Readings
 
-**Chapter 19: Testing and Experimenting in Production**
-- 19.1 A Brief History of Testing in Production
-- 19.2 Scenario: Suggested Replies in a Support Console
-- 19.3 Measuring System Success in Production
-- 19.4 Measuring Model Quality in Production
-- 19.5 Designing Quality Measures with Telemetry
-- 19.6 Experimenting in Production
-- 19.7 Summary
-- 19.8 Further Readings
+**Chapter 20: Testing and Experimenting in Production**
+- 20.1 A Brief History of Testing in Production
+- 20.2 Scenario: Suggested Replies in a Support Console
+- 20.3 Measuring System Success in Production
+- 20.4 Measuring Model Quality in Production
+- 20.5 Designing Quality Measures with Telemetry
+- 20.6 Experimenting in Production
+- 20.7 Summary
+- 20.8 Further Readings
 
 ### Part V: Running It Well
 
-**Chapter 20: Process Models for Data Science and Software Engineering**
-- 20.1 The Data-Science Process
-- 20.2 The Software-Engineering Process
-- 20.3 Tensions Between the Two Processes
-- 20.4 Integrated Processes for AI-Enabled Systems
-- 20.5 Summary
-- 20.6 Further Readings
+**Chapter 21: Process Models for Data Science and Software Engineering**
+- 21.1 The Data-Science Process
+- 21.2 The Software-Engineering Process
+- 21.3 Tensions Between the Two Processes
+- 21.4 Integrated Processes for AI-Enabled Systems
+- 21.5 Summary
+- 21.6 Further Readings
 
-**Chapter 21: Interdisciplinary Teams**
-- 21.1 Scenario: A Public-Health Team Forecasting Clinic Demand
-- 21.2 Why One Unicorn Is Not Enough
-- 21.3 Conflicts Within and Between Teams
-- 21.4 Coordination Costs
-- 21.5 Conflicting Goals and T-Shaped People
-- 21.6 Groupthink and How to Avoid It
-- 21.7 Team Structure and Allocating Experts
-- 21.8 Learning from DevOps and MLOps Culture
-- 21.9 Summary
-- 21.10 Further Readings
+**Chapter 22: Interdisciplinary Teams**
+- 22.1 Scenario: A Public-Health Team Forecasting Clinic Demand
+- 22.2 Why One Unicorn Is Not Enough
+- 22.3 Conflicts Within and Between Teams
+- 22.4 Coordination Costs
+- 22.5 Conflicting Goals and T-Shaped People
+- 22.6 Groupthink and How to Avoid It
+- 22.7 Team Structure and Allocating Experts
+- 22.8 Learning from DevOps and MLOps Culture
+- 22.9 Summary
+- 22.10 Further Readings
 
-**Chapter 22: Technical Debt**
-- 22.1 Scenario: Crop-Monitoring Drones
-- 22.2 Deliberate and Prudent Technical Debt
-- 22.3 Technical Debt in Machine-Learning Projects
-- 22.4 Managing Technical Debt
-- 22.5 Summary
-- 22.6 Further Readings
-
-### Part VI: Building It Responsibly
-
-**Chapter 23: Responsible Engineering**
-- 23.1 Legal and Ethical Responsibilities
-- 23.2 Why Responsible Engineering Matters for ML-Enabled Systems
-- 23.3 Facets of Responsible ML Engineering
-- 23.4 Regulation Is Coming
+**Chapter 23: Technical Debt**
+- 23.1 Scenario: Crop-Monitoring Drones
+- 23.2 Deliberate and Prudent Technical Debt
+- 23.3 Technical Debt in Machine-Learning Projects
+- 23.4 Managing Technical Debt
 - 23.5 Summary
 - 23.6 Further Readings
 
-**Chapter 24: Versioning, Provenance, and Reproducibility**
-- 24.1 Scenario: Debugging an Insurance Quote
-- 24.2 Versioning
-- 24.3 Data Provenance and Lineage
-- 24.4 Reproducibility
-- 24.5 Putting the Pieces Together
-- 24.6 Summary
-- 24.7 Further Readings
+### Part VI: Building It Responsibly
 
-**Chapter 25: Explainability**
-- 25.1 Scenario: A Vendor Model for Hospital Readmission Risk
-- 25.2 Defining Explainability
-- 25.3 Explaining a Model
-- 25.4 Explaining a Prediction
-- 25.5 Explaining Data and Training
-- 25.6 The Dark Side of Explanations
-- 25.7 Summary
-- 25.8 Further Readings
+**Chapter 24: Responsible Engineering**
+- 24.1 Legal and Ethical Responsibilities
+- 24.2 Why Responsible Engineering Matters for ML-Enabled Systems
+- 24.3 Facets of Responsible ML Engineering
+- 24.4 Regulation Is Coming
+- 24.5 Summary
+- 24.6 Further Readings
 
-**Chapter 26: Fairness**
-- 26.1 Scenario: Tenant Screening for Rental Housing
-- 26.2 Fairness Concepts
-- 26.3 Measuring and Improving Fairness at the Model Level
-- 26.4 Fairness Is a System-Wide Concern
-- 26.5 Summary
-- 26.6 Further Readings
+**Chapter 25: Versioning, Provenance, and Reproducibility**
+- 25.1 Scenario: Debugging an Insurance Quote
+- 25.2 Versioning
+- 25.3 Data Provenance and Lineage
+- 25.4 Reproducibility
+- 25.5 Putting the Pieces Together
+- 25.6 Summary
+- 25.7 Further Readings
 
-**Chapter 27: Safety and Security**
-- 27.1 Scenario: Phishing Detection for a Mail Gateway
-- 27.2 Safety and Reliability
-- 27.3 Improving Model Reliability
-- 27.4 Building Safer Systems
-- 27.5 The Alignment Problem
-- 27.6 Security Requirements
-- 27.7 Attacks and Defenses
-- 27.8 ML-Specific Attacks
-- 27.9 Threat Modeling and Designing for Security
-- 27.10 Data Privacy
-- 27.11 Summary
-- 27.12 Further Readings
+**Chapter 26: Explainability**
+- 26.1 Scenario: A Vendor Model for Hospital Readmission Risk
+- 26.2 Defining Explainability
+- 26.3 Explaining a Model
+- 26.4 Explaining a Prediction
+- 26.5 Explaining Data and Training
+- 26.6 The Dark Side of Explanations
+- 26.7 Summary
+- 26.8 Further Readings
 
-**Chapter 28: Transparency and Accountability**
-- 28.1 Transparency of the Model's Existence
-- 28.2 Transparency of How the Model Works
-- 28.3 Human Oversight and Appeals
-- 28.4 Accountability and Culpability
-- 28.5 Summary
-- 28.6 Further Readings
+**Chapter 27: Fairness**
+- 27.1 Scenario: Tenant Screening for Rental Housing
+- 27.2 Fairness Concepts
+- 27.3 Measuring and Improving Fairness at the Model Level
+- 27.4 Fairness Is a System-Wide Concern
+- 27.5 Summary
+- 27.6 Further Readings
 
-### Appendices (written by the same agent as Chapter 28)
+**Chapter 28: Safety and Security**
+- 28.1 Scenario: Phishing Detection for a Mail Gateway
+- 28.2 Safety and Reliability
+- 28.3 Improving Model Reliability
+- 28.4 Building Safer Systems
+- 28.5 The Alignment Problem
+- 28.6 Security Requirements
+- 28.7 Attacks and Defenses
+- 28.8 ML-Specific Attacks
+- 28.9 Threat Modeling and Designing for Security
+- 28.10 Data Privacy
+- 28.11 Summary
+- 28.12 Further Readings
+
+**Chapter 29: Transparency and Accountability**
+- 29.1 Transparency of the Model's Existence
+- 29.2 Transparency of How the Model Works
+- 29.3 Human Oversight and Appeals
+- 29.4 Accountability and Culpability
+- 29.5 Summary
+- 29.6 Further Readings
+
+### Appendices
 - **Appendix A: Practical Checklists**: about 1,800 words. Short checklists for requirements, data, model evaluation, deployment, monitoring, and responsible-engineering review. Use `- [ ]` style bullets.
+- **Appendix C: Reference Architectures**: six architectures (training platform, online inference, RAG, LLM serving, agent harness, evaluation loop), each with a diagram. File `appC.md`.
 - **Appendix B: Glossary**: about 2,800 words. Alphabetical. Each entry: `**Term.** One to three sentence definition.` Use the letter headings `## A`, `## B`, etc. (These are the only chapter-less H2s; the file starts with `# Appendix A: Practical Checklists` and Appendix B is in its own file, starting with `# Appendix B: Glossary`.)
 
 ## Quality bar
