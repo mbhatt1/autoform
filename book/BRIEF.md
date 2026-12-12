@@ -37,7 +37,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 ### Part I: Foundations
 
 **Chapter 1: Why Machine Learning Is a Software Problem**
-- 1.1 A Motivating Example: A Lecture-Transcription Start-up (scenario: a small team builds a service that turns recorded lectures into searchable notes)
+- 1.1 A Motivating Example: A Receipt-Scanning Start-up (scenario: a small team builds a service that turns photographed receipts into bookkeeping entries)
 - 1.2 What Changes When the Program Learns from Data
 - 1.3 Where Projects Usually Go Wrong
 - 1.4 A Roadmap for This Book
@@ -81,7 +81,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 5.7 Further Readings
 
 **Chapter 6: Setting and Measuring Goals**
-- 6.1 Scenario: A Self-Help Legal-Information Chatbot
+- 6.1 Scenario: A Math Tutoring Assistant
 - 6.2 Setting Goals That Can Be Checked
 - 6.3 Measurement in a Nutshell
 - 6.4 Leading and Lagging Indicators
@@ -89,7 +89,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 6.6 Further Readings
 
 **Chapter 7: Gathering Requirements**
-- 7.1 Scenario: Fall Detection with a Smartwatch
+- 7.1 Scenario: Drowsiness Alerts for a Trucking Fleet
 - 7.2 Untangling Requirements
 - 7.3 Eliciting Requirements from Stakeholders
 - 7.4 How Much Requirements Engineering, and When
@@ -114,7 +114,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 9.6 Further Readings
 
 **Chapter 10: Quality Attributes of ML Components**
-- 10.1 Scenario: Detecting Credit-Card Fraud
+- 10.1 Scenario: Screening Parcels at a Customs Hub
 - 10.2 From System Quality to Model and Pipeline Quality
 - 10.3 Common Quality Attributes
 - 10.4 Constraints and Trade-offs
@@ -122,7 +122,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 10.6 Further Readings
 
 **Chapter 11: Serving Models**
-- 11.1 Scenario: Augmented-Reality Translation
+- 11.1 Scenario: A Voice Assistant for Warehouse Pickers
 - 11.2 The Model Inference Function
 - 11.3 Feature Encoding
 - 11.4 Model Serving Infrastructure
@@ -133,7 +133,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 11.9 Further Readings
 
 **Chapter 12: Automating the Pipeline**
-- 12.1 Scenario: Home-Value Prediction
+- 12.1 Scenario: Delivery-Time Estimates for a Grocery Service
 - 12.2 Designing for Evolution and Experimentation
 - 12.3 Pipeline Thinking
 - 12.4 Stages of a Machine-Learning Pipeline
@@ -142,7 +142,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 12.7 Further Readings
 
 **Chapter 13: Scaling the System**
-- 13.1 Scenario: Photo Hosting and Search at Large Scale
+- 13.1 Scenario: Music Streaming with Search at Large Scale
 - 13.2 Scaling by Distributing Work
 - 13.3 Data Storage at Scale
 - 13.4 Distributed Data Processing
@@ -152,7 +152,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 13.8 Further Readings
 
 **Chapter 14: Planning for Operations**
-- 14.1 Scenario: A Blogging Platform with a Spam Filter
+- 14.1 Scenario: A Marketplace with a Listing Screener
 - 14.2 Service-Level Objectives
 - 14.3 Observability
 - 14.4 Automating Deployments
@@ -175,7 +175,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 15.7 Further Readings
 
 **Chapter 16: Model Quality**
-- 16.1 Scenario: Cancer Prognosis Support
+- 16.1 Scenario: Screening Retinal Images for Eye Disease
 - 16.2 Defining Correctness and Fit
 - 16.3 Measuring Prediction Accuracy
 - 16.4 Model Evaluation Beyond Accuracy
@@ -185,7 +185,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 16.8 Further Readings
 
 **Chapter 17: Data Quality**
-- 17.1 Scenario: Inventory Management
+- 17.1 Scenario: Rebalancing a Bike-Share Network
 - 17.2 Data-Quality Challenges
 - 17.3 Data-Quality Checks
 - 17.4 Drift and Data-Quality Monitoring
@@ -206,7 +206,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 
 **Chapter 19: Testing and Experimenting in Production**
 - 19.1 A Brief History of Testing in Production
-- 19.2 Scenario: Meeting Minutes for Video Calls
+- 19.2 Scenario: Suggested Replies in a Support Console
 - 19.3 Measuring System Success in Production
 - 19.4 Measuring Model Quality in Production
 - 19.5 Designing Quality Measures with Telemetry
@@ -237,7 +237,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 21.10 Further Readings
 
 **Chapter 22: Technical Debt**
-- 22.1 Scenario: Automated Delivery Robots
+- 22.1 Scenario: Crop-Monitoring Drones
 - 22.2 Deliberate and Prudent Technical Debt
 - 22.3 Technical Debt in Machine-Learning Projects
 - 22.4 Managing Technical Debt
@@ -255,7 +255,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 23.6 Further Readings
 
 **Chapter 24: Versioning, Provenance, and Reproducibility**
-- 24.1 Scenario: Debugging a Loan Decision
+- 24.1 Scenario: Debugging an Insurance Quote
 - 24.2 Versioning
 - 24.3 Data Provenance and Lineage
 - 24.4 Reproducibility
@@ -274,7 +274,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 25.8 Further Readings
 
 **Chapter 26: Fairness**
-- 26.1 Scenario: Mortgage Applications
+- 26.1 Scenario: Tenant Screening for Rental Housing
 - 26.2 Fairness Concepts
 - 26.3 Measuring and Improving Fairness at the Model Level
 - 26.4 Fairness Is a System-Wide Concern
@@ -282,7 +282,7 @@ Tone: clear, practical, direct, warm. Teach by scenario. Explain trade-offs hone
 - 26.6 Further Readings
 
 **Chapter 27: Safety and Security**
-- 27.1 Scenario: Content Moderation for a Community Forum
+- 27.1 Scenario: Phishing Detection for a Mail Gateway
 - 27.2 Safety and Reliability
 - 27.3 Improving Model Reliability
 - 27.4 Building Safer Systems
