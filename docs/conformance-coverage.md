@@ -15,7 +15,7 @@ flowchart TD
 
 ## 1. The README figure is not reproducible from the tree
 
-README.md:138 states `conformance.json`: **94 agree, 0 divergences, 133 INCONCLUSIVE** on 227 cases (re-landed 2026-10-09). docs/integrity.md:271-274 repeats it ("every inconclusive a named gap") with no per-cause breakdown.
+README.md:138 states `conformance.json`: **94 agree, 0 divergences, 133 INCONCLUSIVE** on 227 cases (re-landed 2026-10-09). docs/integrity.md:191-200 repeats it ("every inconclusive a named gap") with no per-cause breakdown.
 
 | Finding | Detail |
 |---|---|
@@ -24,7 +24,7 @@ README.md:138 states `conformance.json`: **94 agree, 0 divergences, 133 INCONCLU
 | Defect-corpus runs | Only checked-in cachetools `conformance.json` files: `artifacts/defect/DefectCachetools/{same,cross}-revision/conformance.json` (plus `.log`). Different population: module `DefectCachetools`, 499 functions (AST includes `tests/*.py`, `extensions {".py": 498}`), 416 hole-free, 600-case cap, 100 cases per function, `--no-cache`; 560 and 564 conclusive cases, not 227. They do not reproduce the README figure and must not be quoted as it (`docs/evidence-cachetools.md:10-12`). |
 | Log-only run | `artifacts/defect/DefectCachetoolsNeg/*/conformance.log` (cachetools 7.1.4 / 7.1.5, 493 functions): no json. |
 | Missing | No `core-oracle-Cachetools*.json`, `evidence-Cachetools*.json` or `ledger-Cachetools.json`. `mutation-Cachetools.json` and `mutation-SpecsGenCachetools.json` are irrelevant to conformance (README.md:140 already says the latter is `BASELINE_FAILED`). |
-| Checkable statically | `ast-Cachetools.json` (209 functions) has exactly 5 static holes in 5 functions: 4 x `class-construction:unresolved-lexical-identity:OrderedDict`, 1 x `...:WeakKeyDictionary`. Matches "204 of 209 hole-free" (README.md:139, docs/integrity.md:277-279). The ledger is not in the tree, so the 150 verifiable-core figure is unchecked. |
+| Checkable statically | `ast-Cachetools.json` (209 functions) has exactly 5 static holes in 5 functions: 4 x `class-construction:unresolved-lexical-identity:OrderedDict`, 1 x `...:WeakKeyDictionary`. Matches "204 of 209 hole-free" (README.md:139, docs/integrity.md:201). The ledger is not in the tree, so the 150 verifiable-core figure is unchecked. |
 
 Conclusion: the 133 INCONCLUSIVE cases cannot be classified from the tree. The analysis uses the defect-corpus runs; how the 227-case run would classify is unknown.
 
